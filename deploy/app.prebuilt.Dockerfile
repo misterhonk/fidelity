@@ -26,7 +26,7 @@
 
 # The stable branch: a version tag like 1.29 stops being rebuilt the day its
 # branch ends, and from then on a rebuild changes nothing. Renovate moves both.
-FROM nginx:1.30-alpine@sha256:583b7f2fce1cdb8da5ad5c39ebd3c33b98b87d493190e548bdee1fa8c619c311
+FROM nginx:1.30-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
 
 # The config with this build's Content-Security-Policy (scripts/csp/write.mjs).
 COPY .output/nginx.conf /etc/nginx/conf.d/default.conf

@@ -7,7 +7,7 @@
 #   docker build -f deploy/app.Dockerfile -t fidelity-app .
 
 # --- build ------------------------------------------------------------------
-FROM node:24-alpine@sha256:8a32c8cf649a49915a66e81e7a609223c708d0adabf288ee3f4077d765542f85 AS build
+FROM node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f AS build
 
 # corepack pins the pnpm version from package.json, so the image builds with
 # the same one the lockfile was written by.
@@ -37,7 +37,7 @@ RUN pnpm tokens:build && pnpm icons:build && pnpm exec nuxt build && node script
 # --- serve ------------------------------------------------------------------
 # The stable branch: a version tag like 1.29 stops being rebuilt the day its
 # branch ends, and from then on a rebuild changes nothing. Renovate moves both.
-FROM nginx:1.30-alpine@sha256:583b7f2fce1cdb8da5ad5c39ebd3c33b98b87d493190e548bdee1fa8c619c311 AS serve
+FROM nginx:1.30-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce AS serve
 
 # The config with this build's Content-Security-Policy, written after the build.
 COPY --from=build /src/.output/nginx.conf /etc/nginx/conf.d/default.conf
