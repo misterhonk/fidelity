@@ -9,6 +9,14 @@ Für eine App bedeutet SemVer:
 **MAJOR** = Breaking Change am IndexedDB-Schema ohne automatische Migration ·
 **MINOR** = Features · **PATCH** = Fixes.
 
+## [0.123.2](https://github.com/misterhonk/fidelity/compare/v0.123.1...v0.123.2) (2026-12-24)
+
+
+### Fixed
+
+* **deps:** move the base images to nginx 1.30.9 and node 24.24.0 ([c195e5d](https://github.com/misterhonk/fidelity/commit/c195e5d9b3eb585efb7b76fa5167f4a25c00d492))
+* **deps:** raise hono to 4.13.28 in the hub and the catalogue ([1c3246c](https://github.com/misterhonk/fidelity/commit/1c3246c380044d1eb87b5a7441a17ef81a3b685e))
+
 ## [0.123.1](https://github.com/misterhonk/fidelity/compare/v0.123.0...v0.123.1) (2026-11-08)
 
 
